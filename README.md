@@ -191,7 +191,7 @@ Data_base/
     └── labels/
 ```
 
-O pacote recebido contém **4.727 imagens e 4.727 arquivos de rótulo**, distribuídos da seguinte forma:
+O pacote enviado para esta etapa contém **4.727 imagens e 4.727 arquivos de rótulo**, distribuídos da seguinte forma:
 
 | Partição | Imagens | Rótulos |
 |---|---:|---:|
@@ -204,7 +204,7 @@ A conferência do ZIP confirmou a integridade do arquivo e a correspondência en
 
 O arquivo [data.yaml](Data_base/data.yaml) define duas classes: `0 = Nao drone` e `1 = drone`. Ele aponta para as imagens de treino, validação e teste. A pasta também contém instruções de organização e importação.
 
-**Como obter os arquivos:** baixe o pacote [Data_Base.zip](Data_base/README.md) disponibilizado junto aos arquivos do projeto e extraia preservando as pastas. Em seguida, use a pasta extraída para importar o dataset no Roboflow, selecionando o formato YOLO adequado. O pacote foi organizado localmente e **não é uma exportação emitida pelo Roboflow**.
+**Como obter os arquivos:** utilize o arquivo `Data_Base.zip` enviado nesta conversa e extraia seu conteúdo preservando as pastas. Em seguida, use a pasta extraída para importar o dataset no Roboflow, selecionando o formato YOLO adequado. O pacote foi organizado localmente e **não é uma exportação emitida pelo Roboflow**.
 
 **Nota de armazenamento:** o ZIP possui aproximadamente 150 MB e milhares de arquivos. Para evitar inserir milhares de arquivos binários diretamente no histórico comum do Git, a estrutura de diretórios e os arquivos de configuração estão versionados aqui, mas as imagens e labels não foram enviados ao GitHub nesta etapa. Para versionar o dataset completo, configure Git LFS ou use armazenamento de dados dedicado. A licença das imagens deve ser verificada nas fontes originais.
 
