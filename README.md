@@ -173,6 +173,41 @@ Os arquivos CSV de apoio estão na pasta **[metadados/](https://github.com/Mathe
 
 Informações desconhecidas não devem ser inferidas. A estrutura também contempla imagens sintéticas: image_origin identifica sua natureza e parent_group_id pode relacioná-las à imagem ou grupo de referência. Isso ajuda a evitar que versões derivadas de uma mesma origem sejam distribuídas entre partições diferentes.
 
+### 5.1. Dataset base organizado para YOLO
+
+A versão organizada do dataset segue a estrutura padrão de partições YOLO e está documentada na pasta [Data_base/](Data_base/):
+
+```text
+Data_base/
+├── data.yaml
+├── train/
+│   ├── images/
+│   └── labels/
+├── valid/
+│   ├── images/
+│   └── labels/
+└── test/
+    ├── images/
+    └── labels/
+```
+
+O pacote recebido contém **4.727 imagens e 4.727 arquivos de rótulo**, distribuídos da seguinte forma:
+
+| Partição | Imagens | Rótulos |
+|---|---:|---:|
+| train | 3.309 | 3.309 |
+| valid | 945 | 945 |
+| test | 473 | 473 |
+| **Total** | **4.727** | **4.727** |
+
+A conferência do ZIP confirmou a integridade do arquivo e a correspondência entre imagens e rótulos pelo nome-base, sem imagens sem anotação correspondente ou rótulos órfãos.
+
+O arquivo [data.yaml](Data_base/data.yaml) define duas classes: `0 = Nao drone` e `1 = drone`. Ele aponta para as imagens de treino, validação e teste. A pasta também contém instruções de organização e importação.
+
+**Como obter os arquivos:** baixe o pacote [Data_Base.zip](Data_base/README.md) disponibilizado junto aos arquivos do projeto e extraia preservando as pastas. Em seguida, use a pasta extraída para importar o dataset no Roboflow, selecionando o formato YOLO adequado. O pacote foi organizado localmente e **não é uma exportação emitida pelo Roboflow**.
+
+**Nota de armazenamento:** o ZIP possui aproximadamente 150 MB e milhares de arquivos. Para evitar inserir milhares de arquivos binários diretamente no histórico comum do Git, a estrutura de diretórios e os arquivos de configuração estão versionados aqui, mas as imagens e labels não foram enviados ao GitHub nesta etapa. Para versionar o dataset completo, configure Git LFS ou use armazenamento de dados dedicado. A licença das imagens deve ser verificada nas fontes originais.
+
 ## 6. Partições e data leakage
 
 A divisão considera a relação entre imagens, não apenas a quantidade de arquivos. Frames do mesmo vídeo ou imagens de uma mesma captura/contexto devem ficar na mesma partição. O relatório também descreve destinar imagens de um mesmo dataset à mesma partição.
