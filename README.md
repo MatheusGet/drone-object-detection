@@ -140,6 +140,17 @@ O relatório descreve métodos complementares:
 
 Foi definida uma planilha de catalogação e um dicionário de metadados para registrar informações de cada imagem, padronizar o processo e preservar a rastreabilidade.
 
+Os arquivos CSV de apoio estão na pasta **[metadados/](https://github.com/MatheusGet/drone-object-detection/tree/main/metadados)**. Eles podem ser abertos diretamente no GitHub ou baixados e importados no Excel:
+
+| Arquivo | Conteúdo |
+|---|---|
+| [Catálogo – dicionário de metadados](metadados/Catalogo_Drone_Dicionario.csv) | 63 definições de campos, tipos, descrições e valores permitidos. |
+| [Grupos de classe](metadados/Catalogo_Drone_Grupos_de_classe.csv) | Quantidade de imagens por classe e distribuição indicada entre treino, validação e teste. |
+| [Grupos de captura](metadados/Catalogo_Drone_Grupos_de_captura.csv) | 83 grupos CAP e a linha NAO_AGRUPADAS, com quantidade, classes predominantes e partição. |
+| [Resumo por partição](metadados/Catalogo_Drone_Resumo_por_particao.csv) | Contagem geral de 4.727 imagens: 3.309 treino, 945 validação e 473 teste. |
+
+**Sobre o catálogo completo por imagem:** o arquivo original `Catalogo_Drone(Catalog).csv` contém 4.727 registros e 27 colunas. Ele ainda não foi publicado nesta pasta; por enquanto, os CSVs acima documentam o dicionário, os grupos e a distribuição geral.
+
 | Campo | Significado |
 |---|---|
 | image_id | Identificador único da imagem. |
@@ -324,11 +335,13 @@ Estrutura sugerida:
     │   ├── 01_filtragem_fastdup.ipynb
     │   ├── 02_validacao_dataset.ipynb
     │   └── 03_treinamento_yolo.ipynb
+    ├── metadados/
+    │   ├── Catalogo_Drone_Dicionario.csv
+    │   ├── Catalogo_Drone_Grupos_de_classe.csv
+    │   ├── Catalogo_Drone_Grupos_de_captura.csv
+    │   └── Catalogo_Drone_Resumo_por_particao.csv
     ├── docs/
-    │   ├── dicionario_metadados.md
     │   └── estrategia_experimental.md
-    ├── metadata/
-    │   └── catalogo_metadados.xlsx
     └── articles/
         └── README.md
 
