@@ -1,0 +1,5 @@
+partition,total_images,percentage
+Train,3309,70%
+Validation,945,20%
+Test,473,10%
+Total,4727,100%
