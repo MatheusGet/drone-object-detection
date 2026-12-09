@@ -1,0 +1,9 @@
+class_group_id,Nome,Nº imagens,Treino,Validação,Teste
+GRUPO01,Drone,2911,2036,582,292
+GRUPO02,Avião,605,422,122,61
+GRUPO03,Helicóptero,207,146,40,21
+GRUPO04,Pássaro,732,510,149,73
+GRUPO05,Outro objeto aéreo,5,4,1,0
+GRUPO06,Sem objeto,247,172,49,25
+GRUPO07,Misto,22,19,2,1
+,,100%,70%,20%,10%
