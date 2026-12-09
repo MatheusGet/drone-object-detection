@@ -1,0 +1,28 @@
+Category,Metadata Field,Data Type,Description (English),Allowed Values / Format (English)
+Image Identification,image_id,String,Unique identifier assigned to each image.,"DRONE0000001, DRONE0000002, ..."
+Image Identification,filename,String,Current image filename including extension.,DRONE0000001.jpg
+Image Identification,width,Integer,Image width in pixels.,"Positive integer; e.g., 640"
+Image Identification,height,Integer,Image height in pixels.,"Positive integer; e.g., 640"
+Image Identification,source_dataset,String,Original dataset name or identifier.,Dataset_01 | Roboflow | Custom_Collection | Unknown
+Image Identification,sha256,String,SHA-256 cryptographic hash for integrity and exact duplicate detection.,64 lowercase hexadecimal characters
+Image Provenance,image_origin,Enum,"How the image was captured, obtained, or generated.",Real_Capture | Video_Frame | Synthetic | Augmented | Web_Sourced | Unknown
+Image Provenance,parent_group_id,String / Null,Groups images derived from the same original image.,"PARENT000001, ... | null"
+Image Provenance,capture_group_id,String / Null,"Groups images from the same capture session, video, or acquisition event.","CAPTURE000001, ... | null"
+Object Identification,object_class,Enum / Array,Category of the relevant object(s) in the image.,Drone | Bird | Airplane | Helicopter | Other_Aerial_Object | No_Object | Unknown
+Object Identification,drone_type,Enum,Airframe configuration of a visible drone.,Multirotor | Fixed_Wing | VTOL | Hybrid | Other | Unknown | Not_Applicable
+Object Identification,object_count,Integer,Number of relevant annotated objects in the image.,"Non-negative integer: 0, 1, 2, ..."
+Object Identification,occlusion_level,Enum,Extent to which an object is obscured by another object or scene element.,None | Partial | Severe | Unknown | Not_Applicable
+Object Identification,truncation,Enum,Extent to which the object extends outside image boundaries.,None | Partial | Severe | Unknown | Not_Applicable
+Object Identification,object_visibility,Enum,Clarity with which the target object can be visually distinguished.,High | Moderate | Low | Not_Visible | Unknown
+Environmental Conditions,background_type,Enum,Predominant visual environment behind the target.,Clear_Sky | Cloudy_Sky | Vegetation | Urban | Mountain | Water | Mixed | Other | Unknown
+Environmental Conditions,lighting_condition,Enum,Illumination direction or quality affecting object appearance.,Front_Lighting | Backlighting | Side_Lighting | Diffuse_Lighting | Low_Light | Artificial_Lighting | Unknown
+Environmental Conditions,weather_condition,Enum,Observed or known atmospheric conditions.,Sunny | Partly_Cloudy | Overcast | Rainy | Foggy | Snowy | Unknown
+Environmental Conditions,view_angle,Enum,Camera viewing perspective relative to the target object.,Front | Rear | Left_Side | Right_Side | Top | Bottom | Oblique | Unknown | Not_Applicable
+Environmental Conditions,scale_category,Enum,Apparent object size relative to full image area.,Tiny | Small | Medium | Large | Unknown | Not_Applicable
+Environmental Conditions,background_clutter,Enum,"Density of background textures, edges, structures, and competing objects.",Low | Moderate | High | Unknown
+Dataset Partitioning,split_group_id,String,Group of related images that must stay in the same dataset partition.,"SPLIT000001, ..."
+Dataset Partitioning,partition,Enum,Subset used for model development and evaluation.,Train | Validation | Test | Unassigned
+Object Grouping,class_group_id,String,Group of the image by validated object class.,GRUPO01 … GRUPO07 (see sheet Grupos)
+Object Grouping,class_group_name,String,Name of the class group.,Drone | Avião | Helicóptero | Pássaro | Outro objeto aéreo | Sem objeto | Misto
+Quality Control,dataset_folder,String,Folder of the image in DATASET_DRONES_REAGRUPADO.zip.,CAP0001 … CAP00083 | NAO_AGRUPADAS | REMOVE
+Quality Control,review_notes,String,Anomalies found during validation (see sheet Anomalias).,Free text
