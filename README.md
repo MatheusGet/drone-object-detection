@@ -393,22 +393,64 @@ Os datasets podem ter tamanho elevado e licenças próprias. O repositório deve
 - [YOLO26: Unified Real-Time End-to-End Vision Models (arXiv)](https://arxiv.org/abs/2606.03748)
 - [Deep Learning with Python – Object Detection](https://deeplearningwithpython.io/chapters/chapter12_object-detection/)
 
-### Datasets com endereço identificado nos relatórios
+### Datasets utilizados na construção da base
 
-- [LRDDv3 – artigo do dataset](https://arxiv.org/html/2605.25942v1)
-- [Unmanned Aerial Vehicles Dataset – Zenodo](https://zenodo.org/records/7477569)
-- [Aerial UAV Thermal Inferred Unified Dataset – Kaggle](https://www.kaggle.com/datasets/umuttuygurr/aerial-uav-thermal-inferred-unified-dataset)
-- [Drone Dataset (UAV) – Kaggle](https://www.kaggle.com/datasets/dasmehdixtr/drone-dataset-uav)
-- [Military Drone Swarm and Saturation Attack Dataset – Kaggle](https://www.kaggle.com/datasets/simuletic/military-drone-swarm-and-saturation-attack-dataset)
-- [Airport Drone Threat and Safety Dataset – Kaggle](https://www.kaggle.com/datasets/simuletic/airport-drone-threat-and-safety-dataset)
-- [Drone Detection Dataset – Kaggle](https://www.kaggle.com/datasets/maryamlsgumel/drone-detection-dataset)
-- [UAV-Bird Detection – Roboflow Universe](https://universe.roboflow.com/yolodronebirddt/uav-bird-detection-qtoie)
-- [Drone vs Bird Dataset – Kaggle](https://www.kaggle.com/datasets/muhammadsaoodsarwar/drone-vs-bird)
-- [Seraphim Drone Detection Dataset – GitHub](https://github.com/Seraphim-Defence-Systems/seraphim-drone-detection-dataset)
-- [Drone Dataset – Roboflow Universe](https://universe.roboflow.com/drone-gpmet/drone-xyhff)
+A lista abaixo reúne as 26 fontes identificadas no catálogo de procedência do relatório quinzenal. Os links foram transcritos dos endereços associados às referências no documento. As quantidades de imagens incorporadas e as classes selecionadas estão descritas na seção [3.2 – Catálogo de fontes](#32-catálogo-de-fontes).
 
-Outras fontes do catálogo estão identificadas por nome e autor/publicador nos relatórios; seus endereços devem ser adicionados quando confirmados.
+1. **LRDDv3 – High-Resolution Long-Range Drone Detection Dataset.** Knut Peterson et al.  
+   [Artigo / dataset](https://arxiv.org/html/2605.25942v1)
+2. **Aerial UAV Thermal Inferred Unified Dataset.** Umut Tuygurr.  
+   [Kaggle](https://www.kaggle.com/datasets/umuttuygurr/aerial-uav-thermal-inferred-unified-dataset)
+3. **Unmanned Aerial Vehicles Dataset.** Rafael Makrigiorgis, Nicolas Souli e Panayiotis Kolios; KIOS Research and Innovation Center of Excellence, University of Cyprus.  
+   [Zenodo](https://zenodo.org/records/7477569)
+4. **Drone Dataset (UAV).** Mehdi Özel.  
+   [Kaggle](https://www.kaggle.com/datasets/dasmehdixtr/drone-dataset-uav)
+5. **Military Drone Swarm and Saturation Attack Dataset.** Simuletic.  
+   [Kaggle](https://www.kaggle.com/datasets/simuletic/military-drone-swarm-and-saturation-attack-dataset)
+6. **Airport Drone Threat and Safety Dataset.** Simuletic.  
+   [Kaggle](https://www.kaggle.com/datasets/simuletic/airport-drone-threat-and-safety-dataset)
+7. **Drone Detection Dataset.** Maryam L. S. Gumel.  
+   [Kaggle](https://www.kaggle.com/datasets/maryamlsgumel/drone-detection-dataset)
+8. **UAV-Bird Detection.** yolodronebirddt.  
+   [Roboflow Universe](https://universe.roboflow.com/yolodronebirddt/uav-bird-detection-qtoie)
+9. **Drone vs Bird Dataset.** Muhammad Saood Sarwar.  
+   [Kaggle](https://www.kaggle.com/datasets/muhammadsaoodsarwar/drone-vs-bird)
+10. **Seraphim Drone Detection Dataset.** Seraphim Defence Systems.  
+    [GitHub](https://github.com/Seraphim-Defence-Systems/seraphim-drone-detection-dataset)
+11. **VisioDect Dataset – Aerial Dataset for Scenario-Based Multi-Drone Detection and Identification.** IEEE DataPort.  
+    [IEEE DataPort](https://ieee-dataport.org/documents/visiodect-dataset-aerial-dataset-scenario-based-multi-drone-detection-and-identification)
+12. **Drone Dataset.** drone-gpmet.  
+    [Roboflow Universe](https://universe.roboflow.com/drone-gpmet/drone-xyhff)
+13. **Drone Detection Dataset.** pathikg.  
+    [Hugging Face](https://huggingface.co/datasets/pathikg/drone-detection-dataset)
+14. **Aircraft Dataset 2.** Vastech90.  
+    [Kaggle](https://www.kaggle.com/datasets/vastech90/aircraft-dataset2)
+15. **Airplanes Dataset.** yolo-7zf46.  
+    [Roboflow Universe](https://universe.roboflow.com/yolo-7zf46/airplanes-ecccl)
+16. **Helicopters of DC Dataset.** helicoptersofdc.  
+    [Roboflow Universe](https://universe.roboflow.com/helicoptersofdc/helicopters-of-dc-ghwuq/browse?browseQuery=true)
+17. **Commercial Aircraft Dataset.** Nely G.  
+    [Kaggle](https://www.kaggle.com/datasets/nelyg8002000/commercial-aircraft-dataset)
+18. **Multiclass Image Dataset: Airplane and Car.** Abtab M.  
+    [Kaggle](https://www.kaggle.com/datasets/abtabm/multiclassimagedatasetairplanecar)
+19. **Military Aircraft Detection Dataset.** a2015003713.  
+    [Hugging Face](https://huggingface.co/datasets/a2015003713/military-aircraft-detection-dataset)
+20. **Final Validation Dataset.** convert-najfr.  
+    [Roboflow Universe](https://universe.roboflow.com/convert-najfr/finalvalidation-hopefully)
+21. **Airborne Object Detection (AOD4).** Airborne Object Detection.  
+    [Roboflow Universe](https://universe.roboflow.com/airborne-object-detection/airborne-object-detection-4-aod4)
+22. **Airplane Detection.** proyectotfg.  
+    [Roboflow Universe](https://universe.roboflow.com/proyectotfg/airplane-detection-fmc08)
+23. **Birds Flying Dataset.** Nely G.  
+    [Kaggle](https://www.kaggle.com/datasets/nelyg8002000/birds-flying)
+24. **Drone vs Bird for YOLO.** Romsham.  
+    [Kaggle](https://www.kaggle.com/datasets/romsham/dronevsbird-foryolo)
+25. **AirBirds Dataset.** abhi9568.  
+    [Hugging Face](https://huggingface.co/datasets/abhi9568/AirBirds/tree/main)
+26. **AirBirds Dataset.** yunfei66666.  
+    [Hugging Face](https://huggingface.co/datasets/yunfei66666/AirBirds/tree/main)
 
+**Observação:** os nomes, autores/publicadores e links acima seguem o catálogo apresentado no relatório quinzenal (seção 3.2, páginas 5–8). A inclusão de uma fonte nesta lista não implica que todas as imagens originais tenham sido incorporadas integralmente ao dataset final; as quantidades efetivamente selecionadas estão registradas na tabela do catálogo.
 ---
 
 **Uso acadêmico:** este repositório documenta um projeto em desenvolvimento. Ao reutilizar códigos, metadados ou procedimentos, cite o repositório e verifique as licenças das bases originais. A publicação do código não significa que imagens de terceiros possam ser redistribuídas livremente.
