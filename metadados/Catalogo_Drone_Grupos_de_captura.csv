@@ -1,0 +1,85 @@
+Pasta no zip,capture_group_id,Nº imagens,Classes (object_class),Grupo de classe predominante,Partição
+CAP0001,CAPTURE000001,5,Bird (5),Pássaro,Treino
+CAP0002,CAPTURE000002,181,"Drone (168), Drone, Bird (12), No_Object (1)",Drone,Treino
+CAP0003,CAPTURE000003,156,Drone (156),Drone,Validação
+CAP0004,CAPTURE000004,134,Drone (134),Drone,Teste
+CAP0005,CAPTURE000005,199,Drone (199),Drone,Validação
+CAP0006,CAPTURE000006,74,Drone (74),Drone,Validação
+CAP0007,CAPTURE000007,11,"Drone (8), No_Object (3)",Drone,Teste
+CAP0008,CAPTURE000008,12,"Drone (8), No_Object (4)",Drone,Validação
+CAP0009,CAPTURE000009,53,"Drone (49), No_Object (4)",Drone,Treino
+CAP0010,CAPTURE000010,111,Drone (111),Drone,Treino
+CAP0011,CAPTURE000011,4,Bird (4),Pássaro,Treino
+CAP0012,CAPTURE000012,10,Bird (10),Pássaro,Validação
+CAP0013,CAPTURE000013,127,"Drone (125), Bird (1), Drone, Bird (1)",Drone,Teste
+CAP0014,CAPTURE000014,39,Drone (39),Drone,Treino
+CAP0015,CAPTURE000015,97,Drone (97),Drone,Treino
+CAP0016,CAPTURE000016,12,Drone (12),Drone,Treino
+CAP0017,CAPTURE000017,43,Drone (43),Drone,Treino
+CAP0018,CAPTURE000018,218,Drone (218),Drone,Treino
+CAP0019,CAPTURE000019,265,Drone (265),Drone,Treino
+CAP0020,"CAPTURE000016, CAPTURE000020",89,Drone (89),Drone,Treino
+CAP0021,CAPTURE000021,29,Airplane (29),Avião,Validação
+CAP0022,CAPTURE000022,14,Drone (14),Drone,Validação
+CAP0023,CAPTURE000023,14,Bird (14),Pássaro,Validação
+CAP0024,CAPTURE000024,4,Bird (4),Pássaro,Treino
+CAP0025,CAPTURE000025,3,Bird (3),Pássaro,Teste
+CAP0026,CAPTURE000026,3,Bird (3),Pássaro,Validação
+CAP0027,CAPTURE000027,6,Bird (6),Pássaro,Treino
+CAP0028,CAPTURE000028,66,"Drone (61), Drone, Airplane (5)",Drone,Treino
+CAP0029,CAPTURE000029,3,Bird (3),Pássaro,Treino
+CAP0030,CAPTURE000030,24,Drone (24),Drone,Treino
+CAP0031,CAPTURE000031,40,Drone (40),Drone,Treino
+CAP0032,CAPTURE000032,6,Drone (6),Drone,Treino
+CAP0033,CAPTURE000033,7,Drone (7),Drone,Treino
+CAP0034,CAPTURE000034,5,Drone (5),Drone,Treino
+CAP0035,CAPTURE000035,39,Drone (39),Drone,Treino
+CAP0036,CAPTURE000036,35,Airplane (35),Avião,Teste
+CAP0037,CAPTURE000037,4,Drone (4),Drone,Treino
+CAP0038,CAPTURE000038,113,Drone (113),Drone,Validação
+CAP0039,CAPTURE000039,31,Drone (31),Drone,Treino
+CAP0040,CAPTURE000040,8,"Bird (7), No_Object (1)",Pássaro,Validação
+CAP0041,CAPTURE000041,15,Bird (15),Pássaro,Teste
+CAP0042,CAPTURE000042,18,Bird (18),Pássaro,Validação
+CAP0043,CAPTURE000043,13,No_Object (13),Sem objeto,Validação
+CAP0044,CAPTURE000044,45,Drone (45),Drone,Treino
+CAP0045,CAPTURE000045,46,Drone (46),Drone,Treino
+CAP0046,CAPTURE000046,30,Drone (30),Drone,Treino
+CAP0047,CAPTURE000047,20,Drone (20),Drone,Treino
+CAP0048,CAPTURE000048,6,Bird (6),Pássaro,Treino
+CAP0049,CAPTURE000049,5,Bird (5),Pássaro,Treino
+CAP0050,CAPTURE000050,4,Airplane (4),Avião,Treino
+CAP0051,CAPTURE000051,11,Drone (11),Drone,Treino
+CAP0052,CAPTURE000052,8,Bird (8),Pássaro,Treino
+CAP0053,CAPTURE000053,29,Drone (29),Drone,Treino
+CAP0054,CAPTURE000054,3,Drone (3),Drone,Treino
+CAP0055,CAPTURE000055,5,Drone (5),Drone,Treino
+CAP0056,"CAPTURE000046, CAPTURE000056",9,Drone (9),Drone,Treino
+CAP0057,"CAPTURE000016, CAPTURE000057",16,"Helicopter (13), Drone (3)",Helicóptero,Treino
+CAP0058,CAPTURE000058,16,Drone (16),Drone,Treino
+CAP0059,CAPTURE000059,9,Drone (9),Drone,Treino
+CAP0060,CAPTURE000060,26,"Bird (25), No_Object (1)",Pássaro,Treino
+CAP0061,CAPTURE000061,7,Bird (7),Pássaro,Treino
+CAP0062,CAPTURE000062,3,Drone (3),Drone,Treino
+CAP0063,CAPTURE000063,5,Drone (5),Drone,Treino
+CAP0064,CAPTURE000064,18,Drone (18),Drone,Treino
+CAP0065,CAPTURE000065,21,Drone (21),Drone,Treino
+CAP0066,CAPTURE000066,36,"Drone (32), Airplane (4)",Drone,Treino
+CAP0067,CAPTURE000067,8,Bird (8),Pássaro,Validação
+CAP0068,CAPTURE000068,6,Bird (6),Pássaro,Treino
+CAP0069,CAPTURE000069,6,Drone (6),Drone,Treino
+CAP0070,CAPTURE000070,9,Helicopter (9),Helicóptero,Teste
+CAP0071,CAPTURE000071,34,"Drone (33), Other_Aerial_Object (1)",Drone,Treino
+CAP0072,CAPTURE000072,5,Drone (5),Drone,Treino
+CAP0073,-,4,Bird (4),Pássaro,Treino
+CAP0074,-,4,Bird (4),Pássaro,Teste
+CAP0075,-,5,Bird (5),Pássaro,Treino
+CAP0076,-,2,Bird (2),Pássaro,Treino
+CAP0077,-,3,Bird (3),Pássaro,Validação
+CAP0078,-,5,Bird (5),Pássaro,Validação
+CAP0079,-,3,Drone (3),Drone,Validação
+CAP0080,"CAPTURE000016, CAPTURE000018",40,"Drone (39), No_Object (1)",Drone,Treino
+CAP0081,CAPTURE000016,16,Drone (16),Drone,Treino
+CAP0082,-,14,Drone (14),Drone,Treino
+CAP0083,-,6,Drone (6),Drone,Treino
+NAO_AGRUPADAS,-,1839,"Bird (551), Airplane (533), Drone (344), No_Object (218), Helicopter (185), Other_Aerial_Object (4), Helicopter, Other_Aerial_Object (2), Airplane, Helicopter (1), Drone, Airplane (1)",Pássaro,Distribuídas
